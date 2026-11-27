@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyCast - Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <div class="logo">☁ SkyCast</div>
+            <p>Check the weather anywhere in the world.</p>
+        </header>
+
+        <!-- Search Section -->
+        <section class="search-box">
+            <input type="text" id="cityInput"
+                   placeholder="Search city name...">
+            <button id="searchBtn">Search</button>
+            <button id="locationBtn">📍</button>
+        </section>
+
+        <p id="message"></p>
+
+        <!-- Current Weather -->
+        <section class="current-weather">
+
+            <div class="location">
+                <h2 id="cityName">Loading...</h2>
+                <p id="date">Please wait</p>
+            </div>
+
+            <div class="main-weather">
+                <div id="weatherIcon" class="weather-icon">☀️</div>
+                <div>
+                    <h1 id="temperature">--°C</h1>
+                    <p id="weatherDescription">Loading weather...</p>
+                    <p id="feelsLike">Feels like --°C</p>
+                </div>
+            </div>
+
+            <div class="temp-switch">
+                <button id="celsiusBtn" class="active">°C</button>
+                <button id="fahrenheitBtn">°F</button>
+            </div>
+
+        </section>
+
+        <!-- Weather Details -->
+        <h3 class="section-title">Today's Highlights</h3>
+
+        <section class="details-grid">
+
+            <div class="detail-card">
+                <span>💧</span>
+                <p>Humidity</p>
+                <h2 id="humidity">--%</h2>
+            </div>
+
+            <div class="detail-card">
+                <span>🌬️</span>
+                <p>Wind Speed</p>
+                <h2 id="wind">-- km/h</h2>
+            </div>
+
+            <div class="detail-card">
+                <span>🌡️</span>
+                <p>Pressure</p>
+                <h2 id="pressure">-- hPa</h2>
+            </div>
+
+            <div class="detail-card">
+                <span>☀️</span>
+                <p>UV Index</p>
+                <h2 id="uv">--</h2>
+            </div>
+
+            <div class="detail-card">
+                <span>🌅</span>
+                <p>Sunrise</p>
+                <h2 id="sunrise">--</h2>
+            </div>
+
+            <div class="detail-card">
+                <span>🌇</span>
+                <p>Sunset</p>
+                <h2 id="sunset">--</h2>
+            </div>
+
+        </section>
+
+        <!-- Hourly Forecast -->
+        <h3 class="section-title">Hourly Forecast</h3>
+
+        <section id="hourlyForecast" class="hourly-grid">
+            <p>Loading forecast...</p>
+        </section>
+
+        <!-- Weekly Forecast -->
+        <h3 class="section-title">7-Day Forecast</h3>
+
+        <section id="weeklyForecast" class="weekly-grid">
+            <p>Loading forecast...</p>
+        </section>
+
+        <footer>
+            <p>SkyCast Weather App</p>
+            <p>Powered by Open-Meteo</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
